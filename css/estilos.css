@@ -1,0 +1,551 @@
+/*--------------------------------------------*/
+/* FUENTES */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+
+/*--------------------------------------------*/
+/* CSS GLOBAL */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/*--------------------------------------------*/
+/* BODY */
+body{
+    background-color: #20201f;
+    font-family: 'Kanit', sans-serif;
+    color: white;
+}
+
+/*--------------------------------------------*/
+/* HEADER (BANNER SUPERIOR) */
+header{
+    height: 2em;
+    background-color: #403E3D;
+}
+    header img{
+        height: 1.25em;
+    }
+    header a{
+        padding: 0.313em;
+    }
+
+/*--------------------------------------------*/
+/* NAVEGADOR */
+nav{
+    background-color: #ff800000;
+    height: 4.188em;
+}
+    nav img{
+        height: 3.25em;
+    }
+    .links a{
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1em;
+        color: white; 
+    }
+    .links a:hover{
+        color: #E4311B;
+    }
+.actual span{
+    color: #E4311B;
+}
+
+/*--------------------------------------------*/
+/* SECTION */
+section{
+    margin-bottom: 8em;
+}
+
+/*--------------------------------------------*/
+/* TARJETA PARTIDOS */
+
+.resultado{
+    width: 90%;  
+    background-color: #242322;
+    border-radius: 0.625em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}
+        .resultado:hover{
+            box-shadow: 0.063em 0.063em 1.875em #E4311B;
+        }
+        .resultado p{
+            margin-top: 0.5em;
+        }
+        .marcador-partido{
+            display: flex;
+            
+            justify-content: center;
+        }
+            .equipo-local{
+                padding-right: 1.25em;
+            }
+                .equipo-local img{
+                    height: 2.5em;
+                }
+                
+            .equipo-visitante{
+                padding-left: 1.25em;
+            }
+                .equipo-visitante img{
+                    height: 2.5em;
+                }
+        .resultado-fecha{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+            .resultado-fecha span{
+                font-size: 2em;
+            }
+            
+            .fecha-partido{
+                font-size: 0.75em;
+                font-weight: 400;
+            }            
+        .estadio-local{
+            display: flex;            
+        }
+            .estadio-local p{
+                font-weight: 400;
+                font-size: 0.75em;
+            }
+            .estadio-local img{
+                margin-right: 0.2em;
+                height: 1em;
+            }
+
+/*--------------------------------------------*/
+/* NOTICIAS */
+
+.not{
+    background-image: url('../img/fondos/fondo-plantilla-jugadores.avif');
+    color: white;
+    margin-bottom: 1em;
+    box-shadow: 0.5em 0.5em 1em #030303;
+}
+    .not h2{
+        font-weight: 600;
+    }
+    .not h5{
+        font-weight: 600;
+    }
+    .not:hover{
+        transform: scale(1.05);
+        transition: all .3s ease-in-out; 
+    }
+    .not h6{
+        background-color: #BB1B0B;
+        border-radius: 0.625em;
+        width: 13em;
+        height: 1.5em;
+    }
+.fs img{
+    filter: brightness(65%);
+}
+
+/*--------------------------------------------*/
+/* VIDEOS */
+.titulo-seccion{
+    color: white;
+    font-weight: 600;
+    font-size: 3.75em;
+}
+
+.vcard iframe{
+    height: 25em;
+    width: 100%;
+}
+.vcard iframe:hover{
+    box-shadow: 0.063em 0.063em 1.875em #E4311B;
+}
+
+/*--------------------------------------------*/
+/* CAMISETAS */
+.ccard{
+    position: relative;
+    background-color: white;
+    box-shadow: 0.313em 0.313em 0.625em #030303;
+    height: 22.5em;
+    width: 95%;
+    text-align: center;
+    overflow: hidden;
+}   
+
+    .precio{
+       position: absolute;
+       top: 0;
+       right: 0;
+       background-color: #BB1B0B; 
+       width: 5em;
+       height: 1.688em;
+       text-align: center;
+       border-bottom-left-radius: 0.938em;
+    }
+    .ccard img{
+        width: 100%;
+        height: 85%;
+    }
+    .ccard img:hover{
+        transition: all .3s ease-in-out;
+        transform: scale(1.1);
+    }
+
+    .ccard p{
+        color: #BB1B0B;
+        font-size: 1.125em;
+        font-weight: 600;
+        margin-top: 0.625em;
+    }
+
+
+
+/*--------------------------------------------*/
+/* IMAGENES */
+.cruzcampo img{
+    height: 5.625em;
+}
+.mizuno img{
+    height: 6.875em;
+}
+.omega img{
+    height: 4.375em;
+}
+.carousel img{
+    height: 32em;
+    width: 100%;
+}
+.logo-footer img{
+    height: 15em;
+}
+.patrocinadores-sec img{
+    height: 70%;
+}
+
+/*--------------------------------------------*/
+/* FONDOS */
+.fondo-vector{
+    background-image: url('../img/fondos/fondo-aside-nav.jpg');
+    background-size: cover;
+}
+
+.fondo-footer{
+    background-image: url('../img/fondos/fondo-footer.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.fondo-condiciones{
+    background-color: #20201f;
+}
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS */
+.imagen-titulo{
+    position: relative;
+    color: white;
+    font-weight: 600;
+    font-size: 3.75em;
+}
+    .imagen-titulo img{
+        width: 100%;
+    }
+    .imagen-titulo span{
+        position: absolute;
+        bottom: 1.5em;
+        left: 1em;
+        text-shadow: 0.625em 0.625em 1.875em #030303;
+    }
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS_NOTICIAS */
+.clasificacion{
+    background-image: url('../img/fondos/fondo-aside-nav.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; 
+    border-radius: 0.625em;
+    padding: 1.25em; 
+    box-shadow: 0.5em 0.5em 1em #030303;  
+}
+    .clasificacion h3{
+        font-weight: 600;
+    }
+    .clasificacion table{
+        color: white;
+    }
+    .clasificacion td{
+        font-weight: 400;
+    }
+    .clasificacion thead{
+        font-weight: 600;
+        font-size: 1.5em;
+    }
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS_PLANTILLA */
+
+.card{
+    background-image: url('../img/fondos/fondo-plantilla-jugadores.avif');
+}
+
+.jug h3{
+    color: white;
+    font-weight: 600;
+}
+.dorsal-1{
+    position: absolute;
+    top: 0;
+    color: white;
+    font-size: 5em;
+    right: 0.6em;
+}
+.dorsal-2{
+    position: absolute;
+    top: 0;
+    color: white;
+    font-size: 5em;
+    right: 0.4em;
+}
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS_SOCIOS */
+.formulario{
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 10px 10px 30px #030303;
+}
+    .formulario h5{
+        background-image: url('../img/fondos/fondo-aside-nav.jpg');
+        border-radius: 20px 0px 10px 0px;
+        width: 500px;
+        height: 2em;
+    }
+
+.btn{
+    background-color: #BB1B0B;
+    width: 40%;
+}
+
+.mapa iframe{
+    height: 12em;
+    width: 80%;
+}
+.contacto img{
+    width: 3em;
+}
+    .contacto a{
+        color: #030303;
+        font-weight: 400;
+        font-size: 1.25em;
+    }  
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS_CLUB */
+.historia{
+    background-color: white;
+    border-radius: 1.875em;
+    box-shadow: 0.652em 0.625em 1.875em #030303;
+}
+.articulo{            
+    font-weight: 400;
+    color: white;
+    padding-top: 1.875em;
+    position: relative;            
+}
+    .titulo-2{
+        font-size: 1.625em;
+        background-image: url('../img/fondos/banner_nav.png');
+        width: 10em;
+        padding: 0.2em;
+    }
+    .izquierda{
+        position: absolute;
+        left: 0;
+        border-radius: 0 0.625em 0.625em 0;
+    }
+    .derecha{
+        position: absolute;
+        right: 0;
+        border-radius: 0.625em 0 0 0.625em;
+    }
+
+    .contenido-articulo{
+        color: #030303;
+        width: 80%;
+        padding: 2.5em;
+        font-size: 1.125em;
+        margin-top: 3.125em;
+    }
+    .imagen-izquierda img{
+        float: left;
+        width: 28em;
+        padding: 1em;
+    }
+    .imagen-derecha img{
+        float: right;
+        width: 31.25em;
+        padding: 1.25em;
+    }
+
+.galeria{
+    grid-column: 2fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.25em;
+    gap: 1.875em;
+    
+}
+    .galeria img{
+        width: 25em;
+    }
+    .seguir-noticia{
+        background-color: #710909;
+        padding: 0.625em;
+        border-radius: 1.25em;
+        width: 25em;
+        display: flex;
+        align-items: center;
+        gap: 1.25em;
+        margin-top: 3.75em;
+    }
+        .seguir-noticia a{
+            text-decoration: none;
+            
+            font-weight: 400;
+            color: white;
+            font-size: 1.625em;
+        }
+        .seguir-noticia img{
+            width: 1.563em;
+            height: 1.563em;
+        }
+
+/*--------------------------------------------*/
+/* PAGINAS_SECUNDARIAS_CALENDARIO */
+        .EHF-CL-Calendario{
+            color: white;
+            font-weight: 600;
+            font-size: 3.125em;
+            margin-bottom: 6.25em;    
+        }
+            .competicion{
+                padding: 1.875em;
+            }
+            .titulo-liga{
+                text-align: end;
+            }
+
+            .calendario{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1em;
+            }
+        
+            .partido{
+                background-image: url('../img/fondos/fondo-tajeta-partido.jpg');
+                background-repeat: no-repeat;
+                background-size: cover;
+                font-weight: 400;
+                font-size: 0.3em;
+                width: 90%;
+                border-radius: 0.313em;
+                box-shadow: 1em 1em 2em #030303;
+                padding: 0.5em;
+            }
+                .partido:hover{
+                    transition: all .5s ease-in-out;
+                    transform: scale(1.2);
+                }
+                .equipo-local{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1.25em;
+                }
+                .equipo-visitante{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1.25em;
+                }
+                .marcador{
+                    font-size: 2.5em;
+                    display: flex;
+                    justify-content: center;
+                }
+                .fecha{
+                    font-size: 1.25em;
+                    display: flex;
+                    justify-content: center;
+                }
+                .entradas{
+                    background-color: #E4311B;
+                    border-radius: 0.613em;
+                    width: 6.25em;
+                    text-align: center;
+                    padding: 0.313em 0;
+                }
+                    .entradas a{
+                        text-decoration: none;
+                        color: white;
+                        font-weight: 400;
+                    }
+        hr{
+            height: 5px;
+            background-color: white;
+        }
+        
+        .finalizado{
+            background-color: #6e1007;
+        }
+
+        .cart-dropdown {
+            position: relative;
+            display: inline-block;
+          }
+      
+          .cart-dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            z-index: 1;
+          }
+      
+          .cart-dropdown-content a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: #333;
+          }
+      
+          .cart-dropdown-content a:hover {
+            background-color: #ddd;
+          }
+      
+          .cart-dropdown:hover .cart-dropdown-content {
+            display: block;
+          }
+      
+          /* Estilos del botón */
+          .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #E4311B;
+            color: #fff;
+            text-decoration: none;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+          }
+      
+          .btn:hover {
+            background-color: #6e1007;
+          }
